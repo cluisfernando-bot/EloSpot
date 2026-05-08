@@ -1,0 +1,57 @@
+{
+    "taskDefinition": {
+        "taskDefinitionArn": "arn:aws:ecs:sa-east-1:411706530781:task-definition/elospot-backend:1",
+        "containerDefinitions": [
+            {
+                "name": "elospot-container",
+                "image": "411706530781.dkr.ecr.us-east-1.amazonaws.com/elospot-backend:latest",
+                "cpu": 0,
+                "portMappings": [
+                    {
+                        "containerPort": 3000,
+                        "hostPort": 3000,
+                        "protocol": "tcp"
+                    }
+                ],
+                "essential": true,
+                "environment": [],
+                "mountPoints": [],
+                "volumesFrom": [],
+                "systemControls": []
+            }
+        ],
+        "family": "elospot-backend",
+        "executionRoleArn": "arn:aws:iam::411706530781:role/ecsTaskExecutionRole",
+        "networkMode": "awsvpc",
+        "revision": 1,
+        "volumes": [],
+        "status": "ACTIVE",
+        "requiresAttributes": [
+            {
+                "name": "com.amazonaws.ecs.capability.ecr-auth"
+            },
+            {
+                "name": "ecs.capability.execution-role-ecr-pull"
+            },
+            {
+                "name": "com.amazonaws.ecs.capability.docker-remote-api.1.18"
+            },
+            {
+                "name": "ecs.capability.task-eni"
+            }
+        ],
+        "placementConstraints": [],
+        "compatibilities": [
+            "EC2",
+            "MANAGED_INSTANCES",
+            "FARGATE"
+        ],
+        "requiresCompatibilities": [
+            "FARGATE"
+        ],
+        "cpu": "256",
+        "memory": "512",
+        "registeredAt": "2026-05-08T04:09:24.487000+00:00",
+        "registeredBy": "arn:aws:iam::411706530781:root"
+    }
+}

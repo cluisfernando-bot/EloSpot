@@ -1,0 +1,95 @@
+{
+    "service": {
+        "serviceArn": "arn:aws:ecs:sa-east-1:411706530781:service/EloSpotCluster/elospot-service",
+        "serviceName": "elospot-service",
+        "clusterArn": "arn:aws:ecs:sa-east-1:411706530781:cluster/EloSpotCluster",
+        "loadBalancers": [],
+        "serviceRegistries": [],
+        "status": "ACTIVE",
+        "desiredCount": 1,
+        "runningCount": 0,
+        "pendingCount": 0,
+        "launchType": "FARGATE",
+        "platformVersion": "LATEST",
+        "platformFamily": "Linux",
+        "taskDefinition": "arn:aws:ecs:sa-east-1:411706530781:task-definition/elospot-backend:2",
+        "deploymentConfiguration": {
+            "deploymentCircuitBreaker": {
+                "enable": false,
+                "rollback": false
+            },
+            "maximumPercent": 200,
+            "minimumHealthyPercent": 100,
+            "strategy": "ROLLING",
+            "bakeTimeInMinutes": 0
+        },
+        "deployments": [
+            {
+                "id": "ecs-svc/0822671594147076271",
+                "status": "PRIMARY",
+                "taskDefinition": "arn:aws:ecs:sa-east-1:411706530781:task-definition/elospot-backend:2",
+                "desiredCount": 0,
+                "pendingCount": 0,
+                "runningCount": 0,
+                "failedTasks": 0,
+                "createdAt": "2026-05-08T04:16:01.123000+00:00",
+                "updatedAt": "2026-05-08T04:16:01.123000+00:00",
+                "launchType": "FARGATE",
+                "platformVersion": "1.4.0",
+                "platformFamily": "Linux",
+                "networkConfiguration": {
+                    "awsvpcConfiguration": {
+                        "subnets": [
+                            "subnet-0a84e18822d68f176",
+                            "subnet-05645ede0c8d58143",
+                            "subnet-05fe69f2e1674cb00"
+                        ],
+                        "securityGroups": [
+                            "sg-06f6d237ea94b03c2"
+                        ],
+                        "assignPublicIp": "ENABLED"
+                    }
+                },
+                "rolloutState": "IN_PROGRESS",
+                "rolloutStateReason": "ECS deployment ecs-svc/0822671594147076271 in progress."
+            }
+        ],
+        "roleArn": "arn:aws:iam::411706530781:role/aws-service-role/ecs.amazonaws.com/AWSServiceRoleForECS",
+        "events": [],
+        "createdAt": "2026-05-08T04:16:01.123000+00:00",
+        "currentServiceRevisions": [
+            {
+                "arn": "arn:aws:ecs:sa-east-1:411706530781:service-revision/EloSpotCluster/elospot-service/0822671594147076271",
+                "requestedTaskCount": 0,
+                "runningTaskCount": 0,
+                "pendingTaskCount": 0
+            }
+        ],
+        "placementConstraints": [],
+        "placementStrategy": [],
+        "networkConfiguration": {
+            "awsvpcConfiguration": {
+                "subnets": [
+                    "subnet-0a84e18822d68f176",
+                    "subnet-05645ede0c8d58143",
+                    "subnet-05fe69f2e1674cb00"
+                ],
+                "securityGroups": [
+                    "sg-06f6d237ea94b03c2"
+                ],
+                "assignPublicIp": "ENABLED"
+            }
+        },
+        "healthCheckGracePeriodSeconds": 0,
+        "schedulingStrategy": "REPLICA",
+        "deploymentController": {
+            "type": "ECS"
+        },
+        "createdBy": "arn:aws:iam::411706530781:root",
+        "enableECSManagedTags": false,
+        "propagateTags": "NONE",
+        "enableExecuteCommand": false,
+        "availabilityZoneRebalancing": "ENABLED",
+        "resourceManagementType": "CUSTOMER"
+    }
+}
